@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mvlad\\Desktop\\\u0445\u0438\u0438\u043A\\4\\41\\\u0418\u0421\u0420\u041F\u041E\\\u041B\u0430\u0431\u044B\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2171EA89-F626-483E-BE18-11E9A675D2ED}|\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6.csproj|c:\\users\\mvlad\\desktop\\\u0445\u0438\u0438\u043A\\4\\41\\\u0438\u0441\u0440\u043F\u043E\\\u043B\u0430\u0431\u044B\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2171EA89-F626-483E-BE18-11E9A675D2ED}|\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6.csproj|solutionrelative:\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2171EA89-F626-483E-BE18-11E9A675D2ED}|\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6.csproj|C:\\Users\\mvlad\\Desktop\\\u0445\u0438\u0438\u043A\\4\\41\\\u0418\u0421\u0420\u041F\u041E\\\u041B\u0430\u0431\u044B\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2171EA89-F626-483E-BE18-11E9A675D2ED}|\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6.csproj|solutionrelative:\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mvlad\\Desktop\\\u0445\u0438\u0438\u043A\\4\\41\\\u0418\u0421\u0420\u041F\u041E\\\u041B\u0430\u0431\u044B\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\Form1.cs",
+              "RelativeDocumentMoniker": "\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\Form1.cs",
+              "ToolTip": "C:\\Users\\mvlad\\Desktop\\\u0445\u0438\u0438\u043A\\4\\41\\\u0418\u0421\u0420\u041F\u041E\\\u041B\u0430\u0431\u044B\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\Form1.cs",
+              "RelativeToolTip": "\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T03:38:03.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\mvlad\\Desktop\\\u0445\u0438\u0438\u043A\\4\\41\\\u0418\u0421\u0420\u041F\u041E\\\u041B\u0430\u0431\u044B\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\Form1.cs",
+              "RelativeDocumentMoniker": "\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\Form1.cs",
+              "ToolTip": "C:\\Users\\mvlad\\Desktop\\\u0445\u0438\u0438\u043A\\4\\41\\\u0418\u0421\u0420\u041F\u041E\\\u041B\u0430\u0431\u044B\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u0438\u0441\u0440\u043F\u043E_\u043B\u0430\u0431_6\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T03:38:01.13Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
